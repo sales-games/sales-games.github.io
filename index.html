@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Игры для отделов продаж</title>
+<meta name="description" content="Три живых демо: дневной план как битва с драконом, двухнедельная настольная гонка команд и дашборд для руководителей.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a1533'/%3E%3Cpath d='M7 22 16 6l9 16z' fill='%23f4b41a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Golos+Text:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main>
+  <section class="hero" id="dragon" aria-labelledby="hero-title">
+    <h1 id="hero-title">Оплата прошла. Герой&nbsp;бьёт дракона.</h1>
+    <div class="stage">
+      <div class="tv" id="tv">
+        <img src="img/dragon.jpg" width="1600" height="900" alt="Экран игры: шесть героев групп стоят против дракона на горе золота, сверху полоса дневного плана">
+      </div>
+      <div class="remote">
+        <p>Это экран, который висит в отделе. У каждой группы свой герой, у дракона пять голов: по одной за каждые 20&nbsp;% дневного плана.</p>
+        <button type="button" id="pay">Внести оплату</button>
+        <p class="sum" id="sum" aria-live="polite">Нажмите, и герой одной из групп ударит</p>
+        <div class="open">
+          <a href="dragon/">Экран целиком</a>
+          <a href="dragon/rg.html">Страница руководителя</a>
+          <a href="dragon/admin.html">Админка</a>
+        </div>
+      </div>
+    </div>
+    <div class="about">
+      <h2>Победи дракона</h2>
+      <p>Руководитель группы вносит оплату с телефона, и в течение 15 секунд её видит весь отдел. Игра на один день или на неделю, считает рубли или штуки.</p>
+      <p class="tip">Откройте экран и страницу руководителя в двух вкладках одного браузера. Внесите оплату в одной, и герой ударит в другой.</p>
+    </div>
+  </section>
+
+  <section class="game quest" aria-labelledby="quest-title">
+    <a class="shot" href="quest/" tabindex="-1" aria-hidden="true"><img src="img/quest.jpg" width="1600" height="900" alt="" loading="lazy"></a>
+    <div class="text">
+      <h2 id="quest-title">Sales Quest</h2>
+      <p>Настольная гонка на две недели. Шесть команд идут через руины, лёд, вулкан и небеса, а шаги складываются из баллов за счета, разговоры и оплаты.</p>
+      <dl>
+        <dt>Что растит</dt><dd>Темп по трём показателям сразу и вклад каждого менеджера</dd>
+        <dt>Откуда данные</dt><dd>Три выгрузки отчётов, их загружают через админку</dd>
+      </dl>
+      <a class="go" href="quest/">Открыть доску</a>
+      <p class="tip">Доска рассчитана на телевизор или компьютер, на телефоне ей тесно. День игры выбирается в плашке сверху.</p>
+    </div>
+  </section>
+
+  <section class="game pulse" aria-labelledby="pulse-title">
+    <div class="text">
+      <h2 id="pulse-title">Пульс направления</h2>
+      <p>Дашборд для руководителей вместо утреннего обхода отчётов. Видно, в чём группа сильна, где отстаёт и кому из сотрудников нужна помощь.</p>
+      <dl>
+        <dt>Что растит</dt><dd>Разговор руководителя с людьми по фактам</dd>
+        <dt>Что внутри</dt><dd>Карта показателей, рейтинг групп, динамика за четыре недели</dd>
+      </dl>
+      <a class="go" href="pulse/">Открыть дашборд</a>
+    </div>
+    <a class="shot" href="pulse/" tabindex="-1" aria-hidden="true"><img src="img/pulse.jpg" width="1600" height="900" alt="" loading="lazy"></a>
+  </section>
+</main>
+<footer><p>Все люди, группы и цифры в демо выдуманы. Игры работают прямо в вашем браузере: всё, что вы введёте, в нём и останется.</p></footer>
+<script src="site.js"></script>
+</body>
+</html>

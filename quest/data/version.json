@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "rev": "9fbd7a6203c5b03f9fff6681338725bb43ac346e670c900d34de42e9a1846b93",
+  "seasonId": "demo",
+  "updatedAt": "2026-12-23T22:06:13+03:00",
+  "lastImportAt": "2026-12-26T09:00:00+03:00",
+  "files": {
+    "config": "1d5b1e8d6ffbf6c79e164dd92a63e858c85616a998f6fbd97201ef5a32c90d7b",
+    "records": "ec0e7b514f87fa72cd2ab9d5ed40ff85e691266e2533471d859e6f97b08d96c5",
+    "adjustments": "220671a10d5dec0b600fcb12b8809db6f3eac8f96995efdbf06e827de4a40272",
+    "imports": "1e0b06577019d6099037ef55ebaebab83314a1c6514bd105f9df84d010c301ca"
+  }
+}
