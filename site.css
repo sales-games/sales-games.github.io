@@ -27,8 +27,8 @@ img{display:block;width:100%;height:auto}
 .about .tip{background:var(--pale);border-radius:12px;padding:14px 18px;align-self:start}
 
 .game{display:grid;gap:clamp(24px,4vw,60px);align-items:center;margin-top:clamp(64px,9vw,130px)}
-.quest{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
-.pulse{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.game{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 .shot{display:block;border:clamp(6px,.7vw,10px) solid var(--ink);border-radius:clamp(10px,1.1vw,16px);overflow:hidden}
 .text{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:8px 18px}
@@ -39,9 +39,9 @@ dd{font-weight:500}
 footer{margin-top:clamp(64px,8vw,110px);color:var(--soft)}
 
 @media (max-width:900px){
-  .stage,.about,.quest,.pulse{grid-template-columns:minmax(0,1fr)}
+  .stage,.about,.game{grid-template-columns:minmax(0,1fr)}
   .stage{gap:34px}
-  .pulse .shot{order:-1}
+  .shot{order:-1}
   .sum{min-height:1.6em}
 }
 @media (max-width:460px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}}

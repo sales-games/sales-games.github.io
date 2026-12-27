@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Игры для отделов продаж</title>
-<meta name="description" content="Три живых демо: дневной план как битва с драконом, двухнедельная настольная гонка команд и дашборд для руководителей.">
+<meta name="description" content="Шесть живых демо: битва с драконом, поединки отделов, настольная гонка команд, питомцы групп, адвент-календарь и дашборд для руководителей.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232a1533'/%3E%3Cpath d='M7 22 16 6l9 16z' fill='%23f4b41a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,7 +38,21 @@
     </div>
   </section>
 
-  <section class="game quest" aria-labelledby="quest-title">
+  <section class="game" aria-labelledby="battle-title">
+    <div class="text">
+      <h2 id="battle-title">Битва отделов</h2>
+      <p>Шесть руководителей выходят на арену, пара на пару. Оплата группы — это удар её бойца, а в раунде сильнее тот, кто ближе к своему плану.</p>
+      <dl>
+        <dt>Что растит</dt><dd>Выполнение дневного плана по деньгам</dd>
+        <dt>Откуда данные</dt><dd>Руководители вносят оплаты сами, финал считается по файлу</dd>
+      </dl>
+      <a class="go" href="battle/">Открыть арену</a>
+      <p class="tip">В плашке снизу можно запустить раунд, финал дня и звук. Арена рассчитана на телевизор или компьютер.</p>
+    </div>
+    <a class="shot" href="battle/" tabindex="-1" aria-hidden="true"><img src="img/battle.jpg" width="1600" height="900" alt="" loading="lazy"></a>
+  </section>
+
+  <section class="game flip" aria-labelledby="quest-title">
     <a class="shot" href="quest/" tabindex="-1" aria-hidden="true"><img src="img/quest.jpg" width="1600" height="900" alt="" loading="lazy"></a>
     <div class="text">
       <h2 id="quest-title">Sales Quest</h2>
@@ -52,7 +66,34 @@
     </div>
   </section>
 
-  <section class="game pulse" aria-labelledby="pulse-title">
+  <section class="game" aria-labelledby="pets-title">
+    <div class="text">
+      <h2 id="pets-title">Питомцы отделов</h2>
+      <p>У каждой группы свой питомец, и живёт он целый месяц. От оплат вылупляется и растёт, от хороших счетов здоров, без внимания скучает и болеет.</p>
+      <dl>
+        <dt>Что растит</dt><dd>Оплаты и ежедневное качество разговоров</dd>
+        <dt>Что внутри</dt><dd>Домик на шесть комнат, уход за питомцем, магазин мебели, отпуск за выполненный план</dd>
+      </dl>
+      <a class="go" href="pets/">Открыть домик</a>
+      <p class="tip">Нажмите в плашке «Следующий день» и посмотрите, как меняются питомцы. Страница руководителя удобна и с телефона.</p>
+    </div>
+    <a class="shot" href="pets/" tabindex="-1" aria-hidden="true"><img src="img/pets.jpg" width="1600" height="900" alt="" loading="lazy"></a>
+  </section>
+
+  <section class="game flip" aria-labelledby="advent-title">
+    <a class="shot" href="advent/" tabindex="-1" aria-hidden="true"><img src="img/advent.jpg" width="1600" height="900" alt="" loading="lazy"></a>
+    <div class="text">
+      <h2 id="advent-title">Адвент-календарь</h2>
+      <p>Терем, в котором каждый рабочий день декабря открывается новое окно. За ставней праздник и задание, а ответ с фото уходит в почтовый ящик у дома.</p>
+      <dl>
+        <dt>Что растит</dt><dd>Настроение и участие команды перед праздниками</dd>
+        <dt>Кто ведёт</dt><dd>Координатор: придумывает дни в админке и читает там ответы</dd>
+      </dl>
+      <a class="go" href="advent/">Открыть календарь</a>
+    </div>
+  </section>
+
+  <section class="game" aria-labelledby="pulse-title">
     <div class="text">
       <h2 id="pulse-title">Пульс направления</h2>
       <p>Дашборд для руководителей вместо утреннего обхода отчётов. Видно, в чём группа сильна, где отстаёт и кому из сотрудников нужна помощь.</p>
